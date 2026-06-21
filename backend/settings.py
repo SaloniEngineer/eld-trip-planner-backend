@@ -10,7 +10,7 @@ SECRET_KEY = 'django-insecure--x!d^@((%g-(ycflo#^zjnwua(z*f(z88c^r__p)tk2&0+1n)u
 
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['eld-trip-planner-backend-1.onrender.com', 'localhost', '127.0.0.1']
 
 
 # Application definition
